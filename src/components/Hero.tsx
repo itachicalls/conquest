@@ -132,7 +132,7 @@ export function Hero() {
               animate={{ y: [0, -8, 0] }}
               transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
             >
-              <Logo className="h-28 w-auto sm:h-36 lg:h-44" priority />
+              <Logo className="h-28 w-auto sm:h-36 lg:h-44" />
             </motion.div>
           </motion.div>
         </div>

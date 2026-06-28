@@ -41,7 +41,7 @@ export function Header() {
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
           >
-            <Logo className="h-11 w-auto sm:h-12" priority compact />
+            <Logo className="h-11 w-auto sm:h-12" compact />
           </motion.a>
 
           <nav className="hidden items-center gap-1 lg:flex">
